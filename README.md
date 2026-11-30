@@ -68,8 +68,6 @@ A real-time surgical visualization tool that runs live neural data through a CNN
 
 **LinkedIn:** [linkedin.com/in/sakompella](https://www.linkedin.com/in/sakompella)
 
-**Website:** [akompella.dev](https://akompella.dev)
-
 **Location:** Boston, MA
 
 **Availability:** May – December 2027 for summer/fall internships and co-ops
