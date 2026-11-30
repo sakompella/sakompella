@@ -1,52 +1,64 @@
 # Aditya Kompella
 
-Hello! I'm a Sophomore at Computer Science student at Northeastern University, with a passion for systems programming, embedded development, artificial intelligence, and building practical tools. With 5 years of programming experience under my belt, I specialize in low-level systems and creating efficient, well-designed software.
+Hi! I'm a third-year Computer Science student at Northeastern University, concentrating in Artificial Intelligence. I work on systems programming, agentic systems and harness engineering, and machine learning, and I like building practical tools.
 
 ---
 
 ## Technical Skills
 
-**Languages**: Rust / Python / JavaScript / TypeScript / SQL / C / C++ / Bash / Java / Nix
+**Languages**: Rust / Python / Java / JavaScript / TypeScript / C / C++ / SQL / x86_64 Assembly / Bash / Racket / Bend2 / Nix
 
-**Frameworks & Libraries**: Scikit-learn / Pandas / NumPy / OpenCV / React / Svelte / Spring Boot / FastAPI / Flask
+**Frameworks & Libraries**: Scikit-learn / Pandas / NumPy / PyTorch / React / Svelte / Effect / FoldKit / Spring Boot / FastAPI / Flask
 
-**Technologies**: Git / Docker / AWS Lambda / PostgreSQL / SQLite / Linux / Renode
+**Technologies**: Git / Docker / PostgreSQL / SQLite / Linux / MCP / Cloudflare Workers / Durable Objects / Containers / R2
 
 ---
 
 ## Currently Working On
 
-**Firmware & Application Engineer** | Northeastern Satellite Laboratory
+**AI Operations Co-op** | Quince | Sep – Dec 2026
 
-Improving star-tracking on a 2U small-satellite (launches Aug 2026) using computer vision, and building CI/CD with real hardware.
+Building Python tooling for Customer Experience agents to cut escalations and tool-call errors. I design, configure and evaluate the production support chatbots, which have raised deflection by 11%, and I'm building monitoring services so errors get caught and fixed.
 
-**Fullstack / Firmware Software Engineer** | Northeastern Electric Racing
+**Firmware & Application Engineer** | Northeastern Satellite Laboratory | Jan 2026 – Present
 
-Collaborating on a ReactJS dashboard with C sensor integration and Rust middleware for real-time telemetry monitoring.
+Improving star tracking on a 2U small satellite with PyTorch and computer vision, building simulation software in Python, and running CI/CD on satellite-identical hardware.
 
-**Research Assistant & Data Science Internship** | Infinite Sum Modeling
+---
 
-Producing comparative analysis reports and statistical models using GTAP to deliver strategic recommendations for clients.
+## Previously
 
-**ChessVision**
+**Software Developer Intern** | CGI, New York City | Jun – Aug 2026
 
-Building chess transcription system using OpenCV to detect board state and convert gameplay into standard algebraic notation for game analysis, for use for players or tournament managers.
+On a 3-person team I built a SharePoint RAG search agent over MCP and an AI project tracker for two county governments while proposing $350K+/year in workflow fixes.
 
 ---
 
 ## Featured Projects
 
+### Buckshot Arena: [repo](https://github.com/sakompella/buckshot) / [findings](https://buckshot.akompella.dev)
+
+**Oct – Nov 2026**: Bend2, Lean, Rust, TypeScript, MCP, Cloudflare
+
+LLMs play Buckshot Roulette against each other and against a formally checked rules engine. The rules are written in Bend2 and backed by 12 Lean-checked proofs. A Rust minimax search, tested against Bend, scores every model move. The dataset covers 5,000+ matches across 45 Claude and GPT model/effort configs, rated with luck-adjusted Bradley-Terry ratings, seed-clustered bootstraps and move-level regret.
+
+### [stumble](https://github.com/sakompella/cf-stumble)
+
+**Aug 2026 – Present**: TypeScript, Cloudflare Workers, Dynamic Workers, Durable Objects, Containers, R2
+
+A coding agent that edits its own harness, rebuilds itself from a git commit and hot-swaps the running version. Versions are immutable and stored in R2, so a bad change rolls back quickly. Shell commands run in a Dynamic Worker isolate when they need to be fast and in a Container with filesystem snapshots when they need a full environment. Still in progress.
+
+### [rlm-anywhere](https://github.com/sakompella/nit-agent-rlm-anywhere)
+
+**Jun 2026**: Rust
+
+An HTTP proxy that lets existing coding agents (Codex, Claude Code, anything that speaks chat completions) use [Recursive Language Models](https://arxiv.org/abs/2512.24601) for planning and context handling, or pass requests through unchanged.
+
 ### [BrainViz](https://github.com/sakompella/brainstorm-hackathon)
 
-**BrainStorm 2026 Hackathon | January 2026** — Python, FastAPI, Scikit-Learn, JavaScript, WebSocket
+**Precision BrainStorm 2026 Hackathon | Jan 2026**: Python, FastAPI, Scikit-learn, JavaScript, WebSocket
 
-Real-time surgical visualization tool that processes neural data input at 500 Hz to guide neurosurgeons in positioning electrode arrays during brain surgery, using Scikit-learn and an ML signal processing pipeline over websockets. Won **3rd place** in track.
-
-### [AntiDoxx](https://github.com/sakompella/AntiDoxx)
-
-**BostonHacks 2025 | October 2025** — Spring, Java, React, JavaScript
-
-Privacy web app that detects and censors personal identifiable information in text or images using Google Gemini's visual API and custom OCR scanning.
+A real-time surgical visualization tool that runs live neural data through a CNN-based signal processing pipeline and guides neurosurgeons on where to position electrode arrays. Won **3rd place** in its track, and the judges called out the UI design.
 
 ---
 
@@ -56,9 +68,11 @@ Privacy web app that detects and censors personal identifiable information in te
 
 **LinkedIn:** [linkedin.com/in/sakompella](https://www.linkedin.com/in/sakompella)
 
+**Website:** [akompella.dev](https://akompella.dev)
+
 **Location:** Boston, MA
 
-**Availability:** May – December 2026 for co-op/internship opportunities
+**Availability:** May – December 2027 for summer/fall internships and co-ops
 
 ---
 
@@ -66,4 +80,4 @@ _BS in Computer Science, Concentration in Artificial Intelligence_
 
 _Northeastern University, Class of 2028_
 
-**Coursework:** Distributed Systems, Graduate Algorithms, Database Design, Computer Systems, Object-Oriented Development, Foundations of Data Science, Foundations of Cybersecurity, Probability and Statistics, Calculus 1/2
+**Coursework:** Machine Learning, Distributed Systems, Graduate Algorithms, Database Design, Computer Systems, Object-Oriented Development, Foundations of Data Science, Foundations of Cybersecurity, Probability and Statistics
