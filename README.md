@@ -60,6 +60,15 @@ A recreation of Buckshot Roulette as an LLM benchmark and as a PPO environment
 
 A small experiment in getting a LoRA'd Qwen3-4B to catch reward hacking kinds it hasn't trained on.
 
+### smash-rl
+
+**Nov 2026 – Present**: Python, PyTorch, NumPy, Gymnasium, C
+
+An RL agent learning to play Super Smash Bros. Ultimate as Donkey Kong (work in progress)
+
+- Trained a small causal transformer to imitate CPU players in Donkey Kong mirror matches on Final Destination.
+- Used PPO to train the agent against CPUs, itself and earlier versions of itself.
+
 ### [stumble](https://github.com/sakompella/cf-stumble)
 
 **Aug – Sep 2026**: TypeScript, Cloudflare Workers, Dynamic Workers, Durable Objects, Containers, R2
