@@ -70,7 +70,7 @@ An evaluation environment for LLMs to interact with Minecraft in a realtime-ish 
 - Evaluated 8 models over more than 300 scored runs.
 - Had Sonnet 5.6 label 154 failed runs and team games, mostly with older agent versions. In 66%, the agent's program kept running without detecting the problem.
 
-### smash-rl
+### [smash-rl](https://github.com/sakompella/smash-rl)
 
 **Nov 2026 – Present**: Python, PyTorch, NumPy, Gymnasium, C
 
